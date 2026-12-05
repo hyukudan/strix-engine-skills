@@ -1,0 +1,14 @@
+{
+  "schema": "engine-family-budget/v1",
+  "note": "ILLUSTRATIVE numbers only: replace every value with your own model, workload and board",
+  "unit": "round",
+  "device": {"name": "ryzen-ai-max-lpddr5x-8000-256bit",
+             "peaks_TFLOPs": {"fp16_wmma": 44.0},
+             "note": "ILLUSTRATIVE peak: put the sustained rate of the operand class the kernel issues"},
+  "families": {
+    "moe_gate_up": {"bytes": 48, "bytes_unit": "MB", "source": "ILLUSTRATIVE: replace with experts touched per round x bytes per expert from the model config"},
+    "moe_down":    {"bytes": 24, "bytes_unit": "MB", "source": "ILLUSTRATIVE"},
+    "dense_proj":  {"bytes": 30, "bytes_unit": "MB", "source": "ILLUSTRATIVE"},
+    "attn_core":   {"bytes": 64, "bytes_unit": "MB", "flop": 1.0e10, "peak": "fp16_wmma", "source": "ILLUSTRATIVE: KV bytes read per round; flop = 4 * heads * head_dim * ctx * rows"}
+  }
+}

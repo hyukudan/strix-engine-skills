@@ -1,0 +1,17 @@
+"Kind","Agent_Id","Queue_Id","Kernel_Name","Start_Timestamp","End_Timestamp","Private_Segment_Size"
+"KERNEL_DISPATCH",1,1,"load_weights_kernel",0,900000,0
+"KERNEL_DISPATCH",1,1,"rmsnorm_f16",1000000,1020000,0
+"KERNEL_DISPATCH",1,1,"attn_decode_kernel",1030000,1290000,0
+"KERNEL_DISPATCH",1,1,"rmsnorm_f16",1300000,1320000,0
+"KERNEL_DISPATCH",1,1,"moe_gate_up_kernel",1330000,1630000,0
+"KERNEL_DISPATCH",1,1,"moe_down_kernel",1640000,1800000,0
+"KERNEL_DISPATCH",1,1,"dense_gemv_kernel",1810000,1990000,0
+"KERNEL_DISPATCH",1,1,"sample_topk_kernel",2000000,2030000,256
+"KERNEL_DISPATCH",1,1,"rmsnorm_f16",2040000,2060000,0
+"KERNEL_DISPATCH",1,1,"attn_decode_kernel",2070000,2330000,0
+"KERNEL_DISPATCH",1,1,"rmsnorm_f16",2340000,2360000,0
+"KERNEL_DISPATCH",1,1,"moe_gate_up_kernel",2370000,2670000,0
+"KERNEL_DISPATCH",1,1,"moe_down_kernel",2680000,2840000,0
+"KERNEL_DISPATCH",1,1,"dense_gemv_kernel",2850000,3030000,0
+"KERNEL_DISPATCH",1,1,"sample_topk_kernel",3040000,3070000,256
+"KERNEL_DISPATCH",2,1,"other_device_kernel",1100000,1500000,0

@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {"pattern": "attn|attention|flash", "family": "attn_core"},
+    {"pattern": "gate_up", "family": "moe_gate_up"},
+    {"pattern": "down_kernel|down_combine", "family": "moe_down"},
+    {"pattern": "linear|dense|gemv", "family": "dense_proj"},
+    {"pattern": "rmsnorm|norm_", "family": "norm"},
+    {"pattern": "copyBuffer|fillBuffer|memcpy|memset", "family": "copies"},
+    {"pattern": "streamOpsWait", "family": "stream_waits"}
+  ]
+}

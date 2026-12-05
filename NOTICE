@@ -1,0 +1,35 @@
+These agent skills are original work for this engine, licensed under the MIT License in
+LICENSE. Third-party attribution follows.
+
+Upstream: loom-skills by AMD's Loom team (https://github.com/loom-fun/loom-skills), MIT License.
+
+The structure of these skills is modelled on that suite: a knowledge-base skill that holds facts
+once, workflow skills that hold process only, a per-family roofline budget, and an optimization
+loop that ends with a measured stop reason. Some device calibration figures in
+strix-engine-kb/reference/hardware.md are quoted from that suite's published measurements; they are
+marked (a) where they appear and are not re-verified. No code was copied. The original project is
+also credited in README.md.
+
+Its license notice follows.
+
+MIT License
+
+Copyright (c) 2026 Loom Fun contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
